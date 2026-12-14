@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Комаров Егор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 4. Навигационное меню -->
+    <header>
+        <nav class="navbar">
+            <a href="#home">Главная</a>
+            <a href="#about">Обо мне</a>
+            <a href="#gallery">Портфолио</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- Раздел 1: Главная (Изображение с прозрачным фоном вместо SVG) -->
+    <section id="home" class="hero">
+        <img src="avatar.png" alt="Комаров Егор" class="hero-avatar">
+        <h1>Привет, я Комаров Егор</h1>
+        <p>Студент, занимающийся разработкой сервера Minecraft.</p>
+    </section>
+
+    <!-- Раздел 2: Обо мне (Текст > 300 символов + оригинальное фото) -->
+    <section id="about" class="container">
+        <h2>Обо мне</h2>
+        <div class="about-content">
+            <img src="photo.png" alt="Мое фото" class="profile-photo">
+            <p>
+                Я учусь на техническом направлении и увлекаюсь в свободное время созданием
+                своего сервера по майнкрафту. Умею настраивать плагины, а также с помощью
+                нейросетей писать свои простые плагины. Опыт работы примерно 3 года.
+                Стоит учесть, что я занимаюсь этим на любительском уровне и результат
+                может быть не идеальным.
+            </p>
+        </div>
+    </section>
+
+    <!-- 5. Галерея изображений (3-5 фото в сетке) -->
+    <section id="gallery" class="container">
+        <h2>Мои проекты и работы</h2>
+        <div class="grid-gallery">
+            <img src="work1.jpg" alt="Проект 1">
+            <img src="work2.jpg" alt="Проект 2">
+            <img src="work3.jpg" alt="Проект 3">
+        </div>
+    </section>
+
+    <!-- 6. Форма обратной связи в стиле окна Windows XP / 90-х -->
+    <section id="contacts" class="container">
+        <h2>Связаться со мной</h2>
+        <div class="xp-window">
+            <div class="xp-title-bar">
+                <span class="xp-title">Обратная связь — Сообщение.exe</span>
+                <div class="xp-controls">
+                    <span class="xp-btn">_</span>
+                    <span class="xp-btn">□</span>
+                    <span class="xp-btn xp-close">×</span>
+                </div>
+            </div>
+            <div class="xp-body">
+                <form class="contact-form" action="#" method="post">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" placeholder="Введите имя..." required>
+                    
+                    <label for="email">Ваш Email:</label>
+                    <!-- type="email" автоматически проверяет наличие @ -->
+                    <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                    
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Текст сообщения..." required></textarea>
+                    
+                    <div class="xp-actions">
+                        <button type="submit" class="xp-submit">Отправить</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Футер сайта -->
+    <footer>
+        <p>© 2026 Комаров Егор. Все права защищены.</p>
+        <div class="footer-links">
+            <a href="tel:+79819465492">+7 (981) 946-54-92</a> | 
+            <a href="mailto:onelox631@gmail.com">onelox631@gmail.com</a>
+        </div>
+        <div class="socials">
+            <a href="https://github.com/Onelox631" target="_blank">GitHub</a>
+            <a href="https://t.me/egorka_coooox" target="_blank">Мой Telegram</a>
+            <a href="https://t.me/egorshild" target="_blank">Telegram-канал сервера</a>
+        </div>
+    </footer>
+
+</body>
+</html>

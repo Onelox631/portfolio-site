@@ -1,0 +1,237 @@
+/* Плавная прокрутка по якорям */
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    margin: 0;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Меню */
+header {
+    background: #1e293b;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* Общие контейнеры */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f1f5f9;
+}
+
+/* Фото на прозрачном фоне в шапке */
+.hero-avatar {
+    max-width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.15));
+}
+
+/* Блок Обо мне */
+.about-content {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 220px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Сетка галереи (CSS Grid) */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.grid-gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* =========================================
+   Форма в стиле окна Windows XP / 90-х
+   ========================================= */
+.xp-window {
+    max-width: 480px;
+    background: #ece9d8;
+    border: 3px solid #0054e3;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.35);
+    font-family: 'Tahoma', sans-serif;
+}
+
+.xp-title-bar {
+    background: linear-gradient(180deg, #0997ff 0%, #0053ee 8%, #0050ee 40%, #06f 88%, #003dd7 100%);
+    color: #ffffff;
+    padding: 5px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 13px;
+    text-shadow: 1px 1px 1px #00138c;
+    user-select: none;
+}
+
+.xp-controls {
+    display: flex;
+    gap: 3px;
+}
+
+.xp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(180deg, #ffffff 0%, #dcdad5 100%);
+    color: #000000;
+    border: 1px solid #ffffff;
+    border-right-color: #404040;
+    border-bottom-color: #404040;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    text-shadow: none;
+    cursor: default;
+}
+
+.xp-close {
+    background: linear-gradient(180deg, #e87a68 0%, #c8321b 100%);
+    color: #ffffff;
+    border-color: #f3a699;
+    border-right-color: #6b1508;
+    border-bottom-color: #6b1508;
+}
+
+.xp-body {
+    padding: 16px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-form label {
+    font-size: 13px;
+    color: #000000;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 6px 8px;
+    background: #ffffff;
+    border: 2px solid;
+    border-color: #7f9db9 #ffffff #ffffff #7f9db9;
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.25);
+    font-family: 'Tahoma', sans-serif;
+    font-size: 13px;
+    border-radius: 0;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    background: #fffff0;
+}
+
+.xp-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+.xp-submit {
+    padding: 5px 22px;
+    background: linear-gradient(180deg, #ffffff 0%, #e3dfd3 100%);
+    color: #000000;
+    border: 2px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    outline: 1px solid #003c74;
+    border-radius: 3px;
+    font-family: 'Tahoma', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.xp-submit:hover {
+    box-shadow: inset 0 0 0 2px #f8b330;
+}
+
+.xp-submit:active {
+    border-color: #808080 #ffffff #ffffff #808080;
+    background: #dcd8c8;
+}
+
+/* Футер */
+footer {
+    background: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.socials {
+    margin-top: 8px;
+}
+
+/* Адаптивность под мобильные устройства */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+}
