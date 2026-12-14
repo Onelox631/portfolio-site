@@ -70,6 +70,40 @@ header {
     object-fit: cover;
 }
 
+/* Текст о сервере и ядрах */
+.server-info {
+    margin-top: 20px;
+}
+
+.cores-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.core-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.core-icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.core-name {
+    font-weight: 600;
+    color: #0f172a;
+}
+
 /* Сетка галереи (CSS Grid) */
 .grid-gallery {
     display: grid;
@@ -230,6 +264,9 @@ footer a:hover {
     .about-content {
         flex-direction: column;
         text-align: center;
+    }
+    .cores-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
     .grid-gallery {
         grid-template-columns: 1fr;
